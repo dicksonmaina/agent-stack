@@ -1,0 +1,14 @@
+{
+  "agent_dir": "C:\\Users\\user",
+  "name": "JARVIS",
+  "ptt_key": "home",
+  "voice": "bm_lewis",
+  "stt_model": "small.en",
+  "permission_mode": "ask",
+  "mic_mode": "ptt",
+  "thinking_sound": true,
+  "extra_dirs": [
+    "C:\\Users\\user\\Documents\\ObsidianVault"
+  ],
+  "greeting": "Hello Richard, what are we working on today?"
+}

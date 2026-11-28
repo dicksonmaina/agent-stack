@@ -1,0 +1,199 @@
+{
+  "vault": "C:\\Users\\user\\Documents\\ObsidianVault",
+  "nodeCount": 31,
+  "linkCount": 1,
+  "nodes": [
+    {
+      "id": "00-Inbox\\2026-08-16-jarvis-obsidian-brain",
+      "path": "00-Inbox\\2026-08-16-jarvis-obsidian-brain.md",
+      "folder": "00-Inbox",
+      "links": 0
+    },
+    {
+      "id": "00-Inbox\\live-intel-feed",
+      "path": "00-Inbox\\live-intel-feed.md",
+      "folder": "00-Inbox",
+      "links": 0
+    },
+    {
+      "id": "00-Inbox\\README",
+      "path": "00-Inbox\\README.md",
+      "folder": "00-Inbox",
+      "links": 0
+    },
+    {
+      "id": "00-MOC-Index",
+      "path": "00-MOC-Index.md",
+      "folder": "root",
+      "links": 6
+    },
+    {
+      "id": "01-API-Integration\\api_guide",
+      "path": "01-API-Integration\\api_guide.md",
+      "folder": "01-API-Integration",
+      "links": 0
+    },
+    {
+      "id": "01-API-Integration\\README",
+      "path": "01-API-Integration\\README.md",
+      "folder": "01-API-Integration",
+      "links": 1
+    },
+    {
+      "id": "02-Enterprise-Knowledge\\enterprise_knowledge",
+      "path": "02-Enterprise-Knowledge\\enterprise_knowledge.md",
+      "folder": "02-Enterprise-Knowledge",
+      "links": 0
+    },
+    {
+      "id": "02-Enterprise-Knowledge\\github-skill-map",
+      "path": "02-Enterprise-Knowledge\\github-skill-map.md",
+      "folder": "02-Enterprise-Knowledge",
+      "links": 0
+    },
+    {
+      "id": "02-Enterprise-Knowledge\\kilo-code-runtime",
+      "path": "02-Enterprise-Knowledge\\kilo-code-runtime.md",
+      "folder": "02-Enterprise-Knowledge",
+      "links": 0
+    },
+    {
+      "id": "02-Enterprise-Knowledge\\mcp-integration-config",
+      "path": "02-Enterprise-Knowledge\\mcp-integration-config.md",
+      "folder": "02-Enterprise-Knowledge",
+      "links": 0
+    },
+    {
+      "id": "02-Enterprise-Knowledge\\README",
+      "path": "02-Enterprise-Knowledge\\README.md",
+      "folder": "02-Enterprise-Knowledge",
+      "links": 1
+    },
+    {
+      "id": "03-Security\\README",
+      "path": "03-Security\\README.md",
+      "folder": "03-Security",
+      "links": 1
+    },
+    {
+      "id": "03-Security\\security_protocols",
+      "path": "03-Security\\security_protocols.md",
+      "folder": "03-Security",
+      "links": 0
+    },
+    {
+      "id": "04-AI-ML-Fundamentals\\ai_primer",
+      "path": "04-AI-ML-Fundamentals\\ai_primer.md",
+      "folder": "04-AI-ML-Fundamentals",
+      "links": 0
+    },
+    {
+      "id": "04-AI-ML-Fundamentals\\README",
+      "path": "04-AI-ML-Fundamentals\\README.md",
+      "folder": "04-AI-ML-Fundamentals",
+      "links": 1
+    },
+    {
+      "id": "05-Resources\\README",
+      "path": "05-Resources\\README.md",
+      "folder": "05-Resources",
+      "links": 0
+    },
+    {
+      "id": "knowledge-graph",
+      "path": "knowledge-graph.md",
+      "folder": "root",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\about",
+      "path": "Marketing\\about.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\jareds-takes",
+      "path": "Marketing\\jareds-takes.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-analytics",
+      "path": "Marketing\\marketing-analytics.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-content",
+      "path": "Marketing\\marketing-content.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-copywriting",
+      "path": "Marketing\\marketing-copywriting.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-email",
+      "path": "Marketing\\marketing-email.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-fb-ads",
+      "path": "Marketing\\marketing-fb-ads.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-lead-magnets",
+      "path": "Marketing\\marketing-lead-magnets.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\marketing-sales-letter",
+      "path": "Marketing\\marketing-sales-letter.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\Marketing",
+      "path": "Marketing\\Marketing.md",
+      "folder": "Marketing",
+      "links": 11
+    },
+    {
+      "id": "Marketing\\SKILL",
+      "path": "Marketing\\SKILL.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\the-fundamentals",
+      "path": "Marketing\\the-fundamentals.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "Marketing\\the-thesis",
+      "path": "Marketing\\the-thesis.md",
+      "folder": "Marketing",
+      "links": 0
+    },
+    {
+      "id": "README",
+      "path": "README.md",
+      "folder": "root",
+      "links": 1
+    }
+  ],
+  "links": [
+    {
+      "source": "README",
+      "target": "00-MOC-Index"
+    }
+  ]
+}
